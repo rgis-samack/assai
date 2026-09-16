@@ -94,8 +94,8 @@ function desenharCrachaUnicoAssai(doc, item, isFirstOrLast) {
     doc.rect(X_LEFT, yStart, W, CARD_H);
 
     // Linhas divisórias horizontais proporcionais
-    const l1 = yStart + (CARD_H * 0.18); // Abaixo de SKU / Área
-    const l2 = yStart + (CARD_H * 0.44); // Abaixo de Descrição
+    const l1 = yStart + (CARD_H * 0.26); // Abaixo de Descrição
+    const l2 = yStart + (CARD_H * 0.44); // Abaixo de SKU / Área
     const l3 = yStart + (CARD_H * 0.52); // Abaixo dos headers Produto/Qtd
     const l4 = yStart + (CARD_H * 0.84); // Abaixo dos valores Produto/Qtd
 
@@ -108,16 +108,16 @@ function desenharCrachaUnicoAssai(doc, item, isFirstOrLast) {
     const xSplit = X_LEFT + (W * 0.68);
     doc.line(xSplit, l2, xSplit, l4);
 
-    // --- ROW 1: SKU & ÁREA ---
-    doc.setFont("helvetica", "bold");
-    drawAutoFitTextUnico(doc, item.sku, "bold", 65, 24, (W * 0.65) - 30, X_LEFT + 30, yStart + (CARD_H * 0.13), "left");
-    drawAutoFitTextUnico(doc, item.area, "bold", 60, 24, 200, X_RIGHT - 30, yStart + (CARD_H * 0.13), "right");
-
-    // --- ROW 2: DESCRIÇÃO ---
+    // --- ROW 1: DESCRIÇÃO (Superior) ---
     doc.setFont("helvetica", "normal");
     doc.setFontSize(22);
-    doc.text("DESCRIÇÃO", X_LEFT + (W / 2), yStart + (CARD_H * 0.24), { align: "center" });
-    drawAutoFitTextUnico(doc, item.descricao, "bold", 36, 14, W - 40, X_LEFT + (W / 2), yStart + (CARD_H * 0.36), "center");
+    doc.text("DESCRIÇÃO", X_LEFT + (W / 2), yStart + (CARD_H * 0.08), { align: "center" });
+    drawAutoFitTextUnico(doc, item.descricao, "bold", 36, 14, W - 40, X_LEFT + (W / 2), yStart + (CARD_H * 0.19), "center");
+
+    // --- ROW 2: SKU & ÁREA (Meio - no lugar da descrição) ---
+    doc.setFont("helvetica", "bold");
+    drawAutoFitTextUnico(doc, item.sku, "bold", 65, 24, (W * 0.65) - 30, X_LEFT + 30, yStart + (CARD_H * 0.39), "left");
+    drawAutoFitTextUnico(doc, item.area, "bold", 60, 24, 200, X_RIGHT - 30, yStart + (CARD_H * 0.39), "right");
 
     // --- ROW 3: CABEÇALHOS PRODUTO & QUANTIDADE ---
     doc.setFont("helvetica", "normal");
