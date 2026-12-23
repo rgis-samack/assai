@@ -3,152 +3,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assai Atacadista - Samack D697</title>
-    
-    <!-- Google Fonts: Inter & JetBrains Mono para tipografia empresarial -->
+    <title>Assaí Atacadista — Gerador de Crachás | Samack 697</title>
+
+    <!-- Google Fonts: Inter & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
     <!-- Bibliotecas JS (CDN) -->
     <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    
-    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="style.css?v=20261222_m1">
     <link rel="icon" type="image/x-icon" href="app_logo.ico">
 </head>
 <body>
 
-    <!-- Overlay de Drag and Drop Minimalista -->
+    <!-- Overlay de Drag & Drop (usa .drag-active, compatível com app.js) -->
     <div id="drag-overlay">
         <div class="drag-overlay-box">
             <div class="drag-icon-wrapper">
-                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                     <polyline points="17 8 12 3 7 8"></polyline>
                     <line x1="12" y1="3" x2="12" y2="15"></line>
                 </svg>
             </div>
             <h2>Solte o arquivo de contagem aqui</h2>
-            <p>Suporta arquivos .csv, .xlsx ou .xls do inventário Assaí</p>
+            <p>Suporta .csv, .xlsx, .xlsm ou .xls • Assaí Atacadista × RGIS® • Samack 697</p>
         </div>
     </div>
 
-    <!-- 1. Header Corporativo (Padrão Apple Frosted Glass) -->
-    <header class="app-header">
-        <div class="header-container">
-            <div class="brand-group">
-                <img src="2138138.png" alt="RGIS Logo" class="header-logo-img">
-                <div class="brand-divider"></div>
-                <div class="brand-text-container">
-                    <h1 class="brand-title">Gerador de Crachás</h1>
-                    <div class="brand-subtitle">Assaí Atacadista • Inventário D697</div>
+    <!-- 1. Solar Dark Command Header (Desktop 2 zonas | Mobile: Logo Assaí ao lado de Samack 697 + RGIS®) -->
+    <header class="command-header">
+        <div class="command-inner">
+            <div class="assai-badge-slot">
+                <div class="assai-white-badge" title="Assaí Atacadista — Modelo Oficial">
+                    <img src="logo meio.webp" alt="Logo Assaí Atacadista" class="assai-hero-img">
                 </div>
             </div>
-            <div class="header-tags">
-                <span class="status-badge">
-                    <span class="status-indicator"></span>
-                    Sistema Operacional
-                </span>
-                <span class="badge-tag">Modelo Oficial Assaí</span>
-                <div class="creator-badge" title="Automação de Inventário RGIS">
-                    <span class="creator-text">D697 • <b>Samack</b></span>
+
+            <div class="header-divider" aria-hidden="true"></div>
+
+            <div class="title-slot">
+                <div class="rgis-eyebrow-row">
+                    <img src="rgis_logo_white.svg?v=20261222" alt="Logo RGIS" class="rgis-white-logo">
+                    <span class="lockup-eyebrow">Assaí Atacadista • A4 Paisagem</span>
                 </div>
+                <h1 class="lockup-title">Gerador de Crachás</h1>
+                <p class="lockup-sub">Código de barras 13 dígitos • Remoção automática de zeros decimais (.000)</p>
             </div>
+
+            <div class="meta-slot">
+                <div class="status-badge-pill">
+                    <span class="status-dot"></span>
+                    <span class="status-label-full">Sistema Operacional</span>
+                    <span class="status-label-short">Operacional</span>
+                </div>
+                <div class="creator-pill" title="Criado por Samack 697">
+                    <span>by</span> <b>Samack 697</b>
+                </div>
+                <img src="rgis_logo_white.svg?v=20261222" alt="Logo RGIS" class="rgis-mobile-only">
+            </div>
+
+            <nav class="partner-slot" aria-label="Sistema Sam's Club">
+                <a href="https://rgis-samack.github.io/samsclub/" target="_blank" rel="noopener noreferrer" class="partner-logo-card" title="Abrir Gerador de Crachás Sam's Club (nova aba)" aria-label="Acessar sistema Sam's Club">
+                    <img src="sams_logo_hero.png?v=20261222" alt="Logo Sam's Club" class="partner-sams-img">
+                    <span class="partner-ext-icon" aria-hidden="true">
+                        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                    </span>
+                </a>
+            </nav>
         </div>
     </header>
 
+    <!-- 2. Área Principal Sobreposta -->
     <main class="app-main">
-        <!-- 2. Card de Upload (Design Limpo & Intuitivo) -->
-        <section class="card upload-card">
-            <div class="upload-zone-wrapper">
-                <div class="upload-icon-circle">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                        <polyline points="14 2 14 8 20 8"></polyline>
-                        <line x1="12" y1="18" x2="12" y2="12"></line>
-                        <polyline points="9 15 12 12 15 15"></polyline>
-                    </svg>
+        <section class="command-grid">
+            <!-- Card 1: Upload -->
+            <div class="panel upload-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">1. Arquivo de Contagem</h2>
+                    <span class="panel-tag">CSV · XLSX · XLSM · XLS</span>
                 </div>
-                <div class="upload-text-content">
-                    <h2 class="upload-title">Arquivo de Contagem</h2>
-                    <p class="upload-desc">Selecione ou arraste o arquivo <b>Contagem.csv</b> ou planilha <b>Excel (.xlsx / .xls)</b></p>
-                </div>
-                <div class="upload-action-btn">
-                    <input type="file" id="file-input" accept=".csv, .xlsx, .xlsm, .xls" style="display: none;">
-                    
-                    <!-- Atalho Corporativo Sam's Club (Visual Elegante) -->
-                    <a href="https://rgis-samack.github.io/samsclub/" target="_blank" rel="noopener noreferrer" class="sams-shortcut-assai-btn" title="Acessar Sistema Sam's Club (Nova Aba)">
-                        <img src="sams_icon.png" alt="Sam's Club" class="sams-shortcut-assai-img">
-                        <span class="sams-shortcut-assai-text">Sam's Club</span>
-                        <svg class="sams-shortcut-assai-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-                    </a>
 
-                    <button class="btn btn-primary btn-upload-lg" id="btn-file-select">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                            <polyline points="17 8 12 3 7 8"></polyline>
-                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                <div class="dropzone-box">
+                    <div class="dropzone-icon" aria-hidden="true">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="12" y1="18" x2="12" y2="12"></line>
+                            <polyline points="9 15 12 12 15 15"></polyline>
                         </svg>
-                        <span>Selecionar Arquivo</span>
-                    </button>
+                    </div>
+                    <div class="dropzone-copy">
+                        <h3 class="dropzone-heading">Contagem.csv / Planilha</h3>
+                        <p class="dropzone-desc">Arraste o arquivo para esta janela ou selecione <b>Contagem.csv</b> / <b>Excel</b>.</p>
+                    </div>
+                    <div class="dropzone-action">
+                        <input type="file" id="file-input" accept=".csv, .xlsx, .xlsm, .xls" style="display: none;">
+                        <button class="btn btn-orange btn-upload" id="btn-file-select" type="button">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            <span>Selecionar Arquivo</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="status-text" class="status-msg">Aguardando arquivo de contagem...</div>
+            </div>
+
+            <!-- Card 2: Filtro & Placar Solar -->
+            <div class="panel control-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">2. Filtro &amp; Placar Solar</h2>
+                    <span class="panel-tag">TEMPO REAL</span>
+                </div>
+
+                <div class="filter-inline">
+                    <div class="field-group">
+                        <label for="input-inicio" class="field-label">Área Inicial</label>
+                        <input type="number" id="input-inicio" class="input-dark" placeholder="Ex: 1" min="0">
+                    </div>
+                    <div class="field-group">
+                        <label for="input-fim" class="field-label">Área Final</label>
+                        <input type="number" id="input-fim" class="input-dark" placeholder="Ex: 500" min="0">
+                    </div>
+                </div>
+
+                <div class="scoreboard-grid">
+                    <div class="score-tile tile-blue">
+                        <span class="score-label">Total de Itens</span>
+                        <span class="score-value" id="val-total-itens">0 itens</span>
+                    </div>
+                    <div class="score-tile tile-orange">
+                        <span class="score-label">Áreas</span>
+                        <span class="score-value" id="val-total-areas">0 Áreas</span>
+                    </div>
+                    <div class="score-tile tile-red">
+                        <span class="score-label">Páginas A4</span>
+                        <span class="score-value" id="val-pags-total">0 págs A4</span>
+                    </div>
                 </div>
             </div>
-            <div id="status-text" class="status-msg">Aguardando arquivo de contagem...</div>
         </section>
 
-        <!-- 3. Painel de Controle e Filtros de Área (Microsoft Fluent Style) -->
-        <section class="card filter-card">
-            <div class="filter-header">
-                <div class="section-title">
-                    <span>Filtro de Áreas & Métricas do Lote</span>
-                </div>
+        <!-- Card 3: Prévia dos Dados -->
+        <section class="panel table-panel">
+            <div class="panel-header">
+                <h2 class="panel-title">3. Prévia dos Dados (Ordenados por Área)</h2>
+                <span class="panel-tag">ASSAÍ × RGIS®</span>
             </div>
-            
-            <div class="filter-grid">
-                <div class="input-field-group">
-                    <label for="input-inicio">Área Inicial</label>
-                    <div class="input-wrapper">
-                        <input type="number" id="input-inicio" placeholder="Ex: 1" min="0">
-                    </div>
-                </div>
 
-                <div class="input-field-group">
-                    <label for="input-fim">Área Final</label>
-                    <div class="input-wrapper">
-                        <input type="number" id="input-fim" placeholder="Ex: 500" min="0">
-                    </div>
-                </div>
-
-                <!-- Métricas do Lote -->
-                <div class="summary-grid">
-                    <div class="summary-item">
-                        <span class="summary-label">Total de Itens</span>
-                        <span class="summary-val" id="val-total-itens">0 itens</span>
-                    </div>
-                    <div class="summary-item">
-                        <span class="summary-label">Total de Áreas</span>
-                        <span class="summary-val" id="val-total-areas">0 Áreas</span>
-                    </div>
-                    <div class="summary-item">
-                        <span class="summary-label">Páginas A4</span>
-                        <span class="summary-val" id="val-pags-total">0 págs A4</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. Tabela de Dados e Visualização -->
-        <section class="card table-card">
-            <div class="table-header-title">
-                <span>Prévia dos Dados (Ordenados por Área)</span>
-            </div>
             <div class="table-responsive">
-                <!-- Empty State Limpo e Institucional com Animação Fluida -->
                 <div id="empty-state-container" class="empty-hero-box">
-                    <img src="logo meio.webp" alt="Assaí Atacadista" class="animated-hero-logo">
-                    <div class="empty-hero-title">FAÇA O UPLOAD DO ARQUIVO CONTAGEM</div>
+                    <img src="logo meio.webp" alt="Logo Assaí Atacadista" class="empty-hero-logo">
+                    <div class="empty-hero-title">Faça o upload do arquivo contagem</div>
+                    <div class="empty-hero-subtitle">Importe Contagem.csv ou planilha Excel para conferir SKU, código de barras e gerar os crachás oficiais em A4 Paisagem.</div>
                 </div>
 
                 <table id="data-table" style="display: none;">
@@ -161,59 +176,94 @@
                             <th style="width: 130px;" class="center">Quantidade</th>
                         </tr>
                     </thead>
-                    <tbody id="table-body">
-                    </tbody>
+                    <tbody id="table-body"></tbody>
                 </table>
             </div>
         </section>
     </main>
 
-    <!-- 5. Rodapé Fixo de Ações (Dock Apple Style) -->
-    <footer>
-        <button id="btn-gerar-assai" class="btn btn-assai-main">
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="6 9 6 2 18 2 18 9"></polyline>
-                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-                <rect x="6" y="14" width="12" height="8"></rect>
-            </svg>
-            <span>Gerar Crachás (A4 Paisagem)</span>
-        </button>
+    <!-- 3. Rodapé Fixo de Ações -->
+    <footer class="app-footer">
+        <div class="footer-inner">
+            <button id="btn-gerar-assai" class="btn btn-assai-main" type="button">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                    <rect x="6" y="14" width="12" height="8"></rect>
+                </svg>
+                <span>Gerar Crachás (A4 Paisagem)</span>
+            </button>
 
-        <!-- Widget de Suporte Sóbrio -->
-        <div class="support-widget">
-            <div class="support-card-box">
-                <!-- Bandeira de Sergipe Oficial (Vetor Limpo) -->
-                <div class="sergipe-flag-bg">
-                    <svg viewBox="0 0 100 64" width="100%" height="100%" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <div class="footer-meta-row">
+                <button type="button" id="btn-abrir-termos" class="btn-terms-link" title="Consultar Termos de Uso, Propriedade Intelectual e Licença Comercial">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <span>Termos &amp; Licença</span>
+                </button>
+
+                <div class="support-widget">
+                    <svg class="se-flag-mini" viewBox="0 0 100 64" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                         <rect width="100" height="16" y="0" fill="#008037"/>
                         <rect width="100" height="16" y="16" fill="#fedf00"/>
                         <rect width="100" height="16" y="32" fill="#008037"/>
                         <rect width="100" height="16" y="48" fill="#fedf00"/>
                         <rect width="42" height="32" x="0" y="0" fill="#002776"/>
-                        <!-- 5 Estrelas Brancas -->
                         <polygon points="21,11 22.5,14.5 26,14.5 23.2,16.8 24.2,20.2 21,18 17.8,20.2 18.8,16.8 16,14.5 19.5,14.5" fill="#ffffff"/>
                         <polygon points="21,3 22,5.5 24.5,5.5 22.5,7 23.2,9.5 21,8 18.8,9.5 19.5,7 17.5,5.5 20,5.5" fill="#ffffff"/>
                         <polygon points="21,21 22,23.5 24.5,23.5 22.5,25 23.2,27.5 21,26 18.8,27.5 19.5,25 17.5,23.5 20,23.5" fill="#ffffff"/>
                         <polygon points="10,12 11,14.5 13.5,14.5 11.5,16 12.2,18.5 10,17 7.8,18.5 8.5,16 6.5,14.5 9,14.5" fill="#ffffff"/>
                         <polygon points="32,12 33,14.5 35.5,14.5 33.5,16 34.2,18.5 32,17 29.8,18.5 30.5,16 28.5,14.5 31,14.5" fill="#ffffff"/>
                     </svg>
+                    <div class="support-text-brand">
+                        <span class="support-tag-top">SUPORTE SE</span>
+                        <span class="support-tag-sub">Samack 697</span>
+                    </div>
+                    <a href="https://wa.me/5579988694943?text=Oi%2C%20Samack%20!%20Estou%20em%20loja%20no%20invent%C3%A1rio%20do%20Assa%C3%AD%20Atacadista%20e%20tive%20uma%20d%C3%BAvida%20para%20gerar%20os%20crach%C3%A1s.%20Pode%20me%20dar%20um%20suporte%3F" target="_blank" rel="noopener noreferrer" class="support-btn-icon support-wa" title="WhatsApp Suporte: (79) 98869-4943" aria-label="Suporte via WhatsApp">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="#ffffff">
+                            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7.02 8.48 7.02 9.68C7.02 10.88 7.89 12.04 8.01 12.2C8.13 12.37 9.72 14.82 12.16 15.87C12.74 16.12 13.19 16.27 13.55 16.38C14.13 16.57 14.66 16.54 15.08 16.48C15.55 16.41 16.52 15.89 16.72 15.32C16.92 14.75 16.92 14.27 16.86 14.16C16.8 14.05 16.64 13.99 16.4 13.87C16.16 13.75 14.99 13.17 14.77 13.1C14.55 13.02 14.39 12.98 14.23 13.22C14.07 13.47 13.61 14.05 13.47 14.21C13.33 14.37 13.19 14.39 12.95 14.27C12.71 14.15 11.94 13.9 11.02 13.08C10.3 12.44 9.81 11.65 9.67 11.41C9.53 11.17 9.65 11.04 9.77 10.92C9.88 10.81 10.02 10.63 10.14 10.49C10.26 10.35 10.3 10.25 10.38 10.09C10.46 9.93 10.42 9.79 10.36 9.67C10.3 9.55 9.84 8.41 9.65 7.95C9.46 7.5 9.27 7.56 9.13 7.55C9 7.55 8.84 7.55 8.68 7.55"/>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com/felipe.samack" target="_blank" rel="noopener noreferrer" class="support-btn-icon support-ig" title="Instagram: @felipe.samack" aria-label="Instagram @felipe.samack">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="#ffffff">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
                 </div>
-                <div class="support-overlay"></div>
-                <!-- WhatsApp -->
-                <a href="https://wa.me/5579988694943?text=Oi%2C%20Samack%20!%20Estou%20em%20loja%20no%20invent%C3%A1rio%20do%20Assa%C3%AD%20Atacadista%20e%20tive%20uma%20d%C3%BAvida%20para%20gerar%20os%20crach%C3%A1s.%20Pode%20me%20dar%20um%20suporte%3F" target="_blank" rel="noopener noreferrer" class="support-btn-icon support-wa" title="WhatsApp Suporte: (79) 98869-4943">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7.02 8.48 7.02 9.68C7.02 10.88 7.89 12.04 8.01 12.2C8.13 12.37 9.72 14.82 12.16 15.87C12.74 16.12 13.19 16.27 13.55 16.38C14.13 16.57 14.66 16.54 15.08 16.48C15.55 16.41 16.52 15.89 16.72 15.32C16.92 14.75 16.92 14.27 16.86 14.16C16.8 14.05 16.64 13.99 16.4 13.87C16.16 13.75 14.99 13.17 14.77 13.1C14.55 13.02 14.39 12.98 14.23 13.22C14.07 13.47 13.61 14.05 13.47 14.21C13.33 14.37 13.19 14.39 12.95 14.27C12.71 14.15 11.94 13.9 11.02 13.08C10.3 12.44 9.81 11.65 9.67 11.41C9.53 11.17 9.65 11.04 9.77 10.92C9.88 10.81 10.02 10.63 10.14 10.49C10.26 10.35 10.3 10.25 10.38 10.09C10.46 9.93 10.42 9.79 10.36 9.67C10.3 9.55 9.84 8.41 9.65 7.95C9.46 7.5 9.27 7.56 9.13 7.55C9 7.55 8.84 7.55 8.68 7.55"/>
-                    </svg>
-                </a>
-                <!-- Instagram -->
-                <a href="https://instagram.com/felipe.samack" target="_blank" rel="noopener noreferrer" class="support-btn-icon support-ig" title="Instagram: @felipe.samack">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                    </svg>
-                </a>
             </div>
         </div>
     </footer>
+
+    <!-- 4. Modal de Termos de Uso & Licenciamento Comercial -->
+    <div id="modal-termos" class="modal-backdrop">
+        <div class="modal-window">
+            <div class="modal-header">
+                <div class="modal-title-group">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--assai-yellow)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <h3>Termos de Uso, Propriedade Intelectual &amp; Licenciamento</h3>
+                </div>
+                <button type="button" id="btn-fechar-termos" class="modal-close-btn" aria-label="Fechar">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>PROPRIEDADE INTELECTUAL &amp; DIREITOS AUTORAIS</strong><br>
+                Este software, código-fonte, arquitetura de integração e metodologia de diagramação automática de crachás de inventário (A4 Paisagem) são de titularidade exclusiva de <strong>Samack 697</strong>, protegidos pela <strong>Lei Federal nº 9.609/1998</strong> (Proteção de Software), <strong>Lei Federal nº 9.610/1998</strong> (Direitos Autorais) e pelo Código Penal Brasileiro (art. 184).</p>
+                <br>
+                <p><strong>LICENÇA DE USO PESSOAL</strong><br>
+                A utilização desta ferramenta na modalidade web pública é concedida em caráter estritamente pessoal, temporário e revogável. É expressamente vedada a apropriação indevida, descompilação, engenharia reversa, remoção de créditos ou comercialização não autorizada.</p>
+                <br>
+                <p><strong>TELEMETRIA &amp; AUDITORIA DE USO</strong><br>
+                Por motivos de segurança e integridade de ativos digitais, esta aplicação conta com monitoramento ativo contra acessos suspeitos, integrando verificação de conformidade em nuvem (Supabase Kill-Switch).</p>
+                <br>
+                <p><strong>CONTATO PARA LICENCIAMENTO CORPORATIVO</strong><br>
+                Para uso institucional, customizações corporativas ou parcerias comerciais, contate o desenvolvedor via WhatsApp ou pelo e-mail oficial: <a href="mailto:felipesamackofficial@gmail.com" style="color: #fdba74; text-decoration: none; font-weight: 700;">felipesamackofficial@gmail.com</a>.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="btn-entendi-termos" class="btn btn-orange" style="padding: 9px 20px; font-size: 0.84rem;">Entendi e Concordo</button>
+            </div>
+        </div>
+    </div>
 
     <script src="app.js?v=20260916_realtime"></script>
 </body>
